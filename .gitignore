@@ -1,1 +1,8 @@
 .DS_Store
+*.pdf
+*.pptx
+*.pkl
+*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
